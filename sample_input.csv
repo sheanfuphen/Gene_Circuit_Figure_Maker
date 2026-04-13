@@ -1,0 +1,9 @@
+Terminator, SV40
+Gene, gene1, #FFA500, white
+Left_Promoter, TRE3GS
+Gene, UCOE
+Right_Promoter, EF1a
+Gene, gene2
+2A, #90EE90
+Gene, BlastR
+Terminator
